@@ -39,7 +39,7 @@ I'm so interested in Cyber Security, I would consider myself at the intermediate
 
 ### 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkdin.com/in/jefferysimon14)
+[![LinkedIn]
 
 ---
 
