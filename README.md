@@ -39,7 +39,7 @@ I'm so interested in Cyber Security, I would consider myself at the intermediate
 
 ### 📫 Connect With Me
 
-[![LinkedIn]
+
 
 ---
 
